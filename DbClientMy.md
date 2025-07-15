@@ -6,7 +6,7 @@ The [mariadb](https://www.npmjs.com/package/mariadb) driver has a somewhat bizar
 
 Having detected such an object, `DbClientMy` filters it out the sequence of records, and stores into the current [`call`](https://github.com/do-/node-doix-db/wiki/DbCall) context as a property named `.okPacket`.
 
-So you can access it, if necessary, this way:
+So you can access it, if necessary, via the result's `[Symbol.for ('call')]` property:
 
 ```js
   const recordSet = await db.getArray ('CALL mySelectingProcedure (?, ?)', [arg1, arg2])
