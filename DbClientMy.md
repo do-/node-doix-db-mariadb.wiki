@@ -1,0 +1,1 @@
+`DbClientMy` is a [DbClient](https://github.com/do-/node-doix-db/wiki/DbClient) descendant for [MariaDB](https://mariadb.org/): a wrapper above [mariadb](https://www.npmjs.com/package/mariadb) for using in `doix` [Job](https://github.com/do-/node-doix/wiki/Job)s.
