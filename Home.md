@@ -1,0 +1,1 @@
+`doix-db-postgresql` is a [doix-db](https://github.com/do-/node-doix-db/wiki) plugin for the [MariaDB](https://mariadb.org/) DBMS.
