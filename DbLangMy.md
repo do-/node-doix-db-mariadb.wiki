@@ -7,4 +7,4 @@ An instance of `DbLangMy` or its descendant is available as `.lang` property of 
 # Methods
 
 ## `quoteName`
-Quotes the given `name` according to with backticks, escaping `'``'` as `'````'`.
+Quotes the given `name` according to with backticks, escaping `'`'` as `'````'`.
