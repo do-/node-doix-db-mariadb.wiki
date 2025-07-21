@@ -22,8 +22,8 @@ For a given [DbFunction](https://github.com/do-/node-doix-db/wiki/DbFunction), r
 ## `genReCreateProcedure (dbProcedure)`
 For a given [DbProcedure](https://github.com/do-/node-doix-db/wiki/DbProcedure), returns the corresponding `CREATE OR REPLACE` statement.
 
-## `genReCreateTriggers`
-This iterator scans through all `CREATE OR REPLACE TRIGGER` statements in the model
+## `genReCreateTriggers (dbTable)`
+For a given [DbTable](https://github.com/do-/node-doix-db/wiki/DbTable), this iterator scans through all its `CREATE OR REPLACE TRIGGER` statements.
 
 ## `quoteName`
 Quotes the given `name` with backticks.
