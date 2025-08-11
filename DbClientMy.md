@@ -13,3 +13,13 @@ So you can access it, if necessary, via the result's `[Symbol.for ('call')]` pro
 
   const {affectedRows, insertId, warningStatus} = recordSet [Symbol.for ('call')].okPacket
 ```
+
+# Methods
+## `do (q, p, options)`
+
+In addition to the [overridden method](https://github.com/do-/node-doix-db/wiki/DbClient#do-q-p-options):
+* for array-of-array `p`, invokes the [`.batch`](https://mariadb.com/docs/connectors/mariadb-connector-nodejs/connector-nodejs-promise-api#connection.batch-sql-values-promise) method;
+
+* otherwise, invokes 
+  * [`.query`](https://mariadb.com/docs/connectors/mariadb-connector-nodejs/connector-nodejs-promise-api#connection.query-sql-values-greater-than-promise) for `CREATE ...` / `DROP ...` statements;
+  * [`.execute`](https://mariadb.com/docs/connectors/mariadb-connector-nodejs/connector-nodejs-promise-api#connection.execute-sql-values-promise) for all other.
